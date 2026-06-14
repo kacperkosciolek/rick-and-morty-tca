@@ -21,7 +21,7 @@ SwiftUI application built with TCA, based on the [Rick and Morty API documentati
 ## Screenshots
 
 <p float="left">
-  <img src="Screenshots/screenshot1.png" width="250" />
-  <img src="Screenshots/screenshot2.png" width="250" />
-  <img src="Screenshots/screenshot3.png" width="250" />
+  <img src="Screenshots/characters-list.png" width="250" />
+  <img src="Screenshots/character-details.png" width="250" />
+  <img src="Screenshots/episode-details.png" width="250" />
 </p>
